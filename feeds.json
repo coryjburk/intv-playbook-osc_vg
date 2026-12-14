@@ -2,6 +2,13 @@
   "articles": [
     {
       "source": "Supply Chain Dive",
+      "title": "High visibility. Minimal disruption. New pilot shows promise for supply chains.",
+      "link": "https://www.supplychaindive.com/spons/high-visibility-minimal-disruption-new-pilot-shows-promise-for-supply-cha/876522/",
+      "snippet": "Access core intelligence briefings directly.",
+      "date": "Mon, 14 Dec 2026"
+    },
+    {
+      "source": "Supply Chain Dive",
       "title": "Gofo restricts heavier package entry amid peak season volume surge",
       "link": "https://www.supplychaindive.com/news/gofo-restricts-heavier-package-entry-amid-peak-season-volume-surge/877065/",
       "snippet": "Access core intelligence briefings directly.",
@@ -20,14 +27,7 @@
       "link": "https://www.supplychaindive.com/news/amazon-expands-coverage-of-same-day-delivery-with-fresh-groceries/876806/",
       "snippet": "Access core intelligence briefings directly.",
       "date": "Fri, 11 Dec 2026"
-    },
-    {
-      "source": "Supply Chain Dive",
-      "title": "Lands’ End fulfillment costs rise in thick of WMS rollout",
-      "link": "https://www.supplychaindive.com/news/lands-end-fulfillment-costs-rise-in-thick-of-wms-rollout/876918/",
-      "snippet": "Access core intelligence briefings directly.",
-      "date": "Fri, 11 Dec 2026"
     }
   ],
-  "compiled_at": "2026-12-13 10:31:24"
+  "compiled_at": "2026-12-14 11:15:13"
 }
