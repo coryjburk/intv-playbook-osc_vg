@@ -2,6 +2,13 @@
   "articles": [
     {
       "source": "Supply Chain Dive",
+      "title": "Toyota taps chief supply chain officer for North America",
+      "link": "https://www.supplychaindive.com/news/toyota-taps-chief-supply-chain-officer-for-north-america/877267/",
+      "snippet": "Access core intelligence briefings directly.",
+      "date": "Tue, 15 Dec 2026"
+    },
+    {
+      "source": "Supply Chain Dive",
       "title": "CBP eases upcoming import rule changes after stakeholder outcry",
       "link": "https://www.supplychaindive.com/news/cbp-eases-upcoming-import-rule-changes-after-stakeholder-outcry/877220/",
       "snippet": "Access core intelligence briefings directly.",
@@ -20,14 +27,7 @@
       "link": "https://www.supplychaindive.com/news/helly-hansen-to-close-washington-distribution-center/877159/",
       "snippet": "Access core intelligence briefings directly.",
       "date": "Tue, 15 Dec 2026"
-    },
-    {
-      "source": "Supply Chain Dive",
-      "title": "US concludes tariff agreement talks with Vietnam, India",
-      "link": "https://www.supplychaindive.com/news/us-concludes-tariff-agreement-talks-with-vietnam-india/877235/",
-      "snippet": "Access core intelligence briefings directly.",
-      "date": "Tue, 15 Dec 2026"
     }
   ],
-  "compiled_at": "2026-12-15 17:17:51"
+  "compiled_at": "2026-12-16 10:26:17"
 }
